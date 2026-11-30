@@ -1,0 +1,21 @@
+{
+  "scheme": "5d",
+  "scheme_name": "五维度描述",
+  "models": {
+    "vlm": "qwen3-vl-plus",
+    "llm": "qwen-plus"
+  },
+  "stats": {
+    "total_images": 2000,
+    "desc_success": 1425,
+    "desc_failed": 3,
+    "poem_success": 200,
+    "poem_failed": 0,
+    "start": "2026-08-03T17:55:05.181158",
+    "end": "2026-08-03T18:55:44.932909"
+  },
+  "data_format": {
+    "poems_200.json": "image_id, image_path, description, fields, poems{6 styles}",
+    "descriptions_1800.json": "image_id, image_path, description, fields"
+  }
+}

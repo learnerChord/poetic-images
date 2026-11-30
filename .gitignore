@@ -1,0 +1,32 @@
+# 密钥 / 环境变量（绝不提交）
+.streamlit/secrets.toml
+.streamlit/secrets.*.toml
+.env
+.env.*
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 日志 / 临时文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# 大数据与本机图片（按需放在本地，不入库）
+Train/
+images/
+Val/
+*.zip
